@@ -1,0 +1,93 @@
+:root {
+    --primary: #ed1c24; 
+    --accent: #22c55e;
+    --bg: #0b0f1a;
+    --card: #161e2d;
+    --text: #f1f5f9;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; user-select: none; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.fixed-logo {
+    position: fixed;
+    top: -35px;
+    left: -5px;
+    width: 200px;
+    z-index: 1000;
+}
+
+.screen { height: 100vh; display: flex; align-items: center; justify-content: center; width: 100%; }
+
+.card-login {
+    background: var(--card);
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    max-width: 420px;
+}
+
+.logo-text { font-size: 3rem; margin-bottom: 1rem; }
+.logo-text span { color: var(--primary); }
+
+input {
+    width: 100%; padding: 14px; margin: 10px 0;
+    border-radius: 10px; border: 2px solid #2d3748;
+    background: #0b0f1a; color: white;
+}
+
+button {
+    background: var(--primary); color: white; border: none;
+    padding: 14px; border-radius: 10px; cursor: pointer;
+    font-weight: bold; width: 100%; margin-top: 10px;
+}
+
+.header-game { margin: 20px 0; text-align: center; }
+.timer-wrapper { font-size: 2.5rem; color: var(--accent); font-weight: bold; }
+
+.main-container { display: flex; gap: 20px; padding: 10px; flex-wrap: wrap; justify-content: center; }
+
+.panel {
+    background: var(--card); width: 320px; padding: 20px;
+    border-radius: 15px; max-height: 600px; overflow-y: auto;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(18, 28px); /* 18 columnas de 28px */
+    gap: 4px;
+    background: #2d3748;
+    padding: 12px;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.cell {
+    width: 28px; height: 28px; background: var(--bg);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+}
+
+.cell.selected { background: #facc15; color: #000; }
+.cell.correct { background: var(--accent); color: #fff; }
+.cell.wrong { background: #ef4444; }
+
+.found-text { text-decoration: line-through; color: var(--accent); opacity: 0.5; }
+
+.modal {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.9);
+    display: none; align-items: center; justify-content: center; z-index: 100;
+}
+
+.modal-content { background: var(--card); padding: 40px; border-radius: 20px; text-align: center; }
+.highlight { font-size: 1.3rem; color: var(--primary); margin: 20px 0; font-weight: bold; }

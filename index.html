@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAVIsoup Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<img src="DAVIsoup.png" class="fixed-logo" alt="Logo">
+
+<div id="inicio" class="screen">
+    <div class="card-login">
+        <h1 class="logo-text">DAVI<span>soup</span></h1>
+        <p>Participa y registra tu puntaje</p>
+        <input id="nombre" type="text" placeholder="Nombre">
+        <input id="apellido" type="text" placeholder="Apellido">
+        <button id="btnIniciar">Comenzar Reto</button>
+    </div>
+</div>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>🚀 ¡Preparado!</h2>
+        <p>Las palabras con espacios se han unido.</p>
+        <p class="highlight">¡Tienes 10 minutos!</p>
+        <button id="btnContinuar">¡Entendido!</button>
+    </div>
+</div>
+
+<div id="juego" style="display:none;">
+    <div class="header-game">
+        <div class="timer-wrapper">⏳ <span id="timer">10:00</span></div>
+        <div id="estado">Encuentra las palabras...</div>
+    </div>
+    <div class="main-container">
+        <div class="panel">
+            <h3>Preguntas</h3>
+            <ul id="preguntas"></ul>
+        </div>
+        <div id="grid"></div>
+        <div class="panel">
+            <h3>Encontradas</h3>
+            <ul id="encontradasHTML"></ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
